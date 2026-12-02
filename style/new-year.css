@@ -6,6 +6,7 @@
 .font-work-sans{
   font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
+  max-width: 1600px;
 }
 .header-content{
   background-image: url(../images/banner/banner1.png);
@@ -53,11 +54,17 @@
 }
 
 /* year */
+.year{
+   width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
 .year-content{
   display: flex;
+  gap: 87px;
 }
 .year-image {
-  margin: 131px 0 0 206px;
+  margin-top: 131px;
   max-width: 570px;
   height: 724px;
   position: relative;
@@ -83,7 +90,7 @@
 
 }
 .year-heading{
-  padding: 370px 0 0 82px;
+  padding-top: 370px;
 }
 .year-heading h2{
   font-size: 40PX;
