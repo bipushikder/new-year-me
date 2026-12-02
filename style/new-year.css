@@ -112,3 +112,35 @@
 .year-point ol li i{
   color: #16d887;
 }
+
+/* plan */
+
+.my-plan{
+  padding-top: 130px;
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.my-plan .my-plan-heading h2{
+  color: #151414;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  padding-bottom: 55px;
+}
+.plan-card {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+.plan-card .cards h4{
+  font-size: 30px;
+  font-weight: 700;
+  color: #151414;
+  padding-bottom: 15px;
+}
+.plan-card .cards p{
+  font-size: 25px;
+  font-family: 500;
+  color: #737272;
+}
