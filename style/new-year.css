@@ -51,3 +51,57 @@
   font-weight: 600;
   color: #ffffffFF;
 }
+
+/* year */
+.year-content{
+  display: flex;
+}
+.year-image {
+  margin: 131px 0 0 206px;
+  max-width: 570px;
+  height: 724px;
+  position: relative;
+  display: inline-block;
+  
+}
+.year-image img {
+  position: relative;
+  z-index: 2;
+  display: block;
+}
+.year-image::before {
+   content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 527px;
+  height: 527px;
+  background: rgba(241,91,34,0.2);
+  border-radius: 50%;
+  z-index: 1;
+
+}
+.year-heading{
+  padding: 370px 0 0 82px;
+}
+.year-heading h2{
+  font-size: 40PX;
+  max-width: 288px;
+  padding-bottom: 22px;
+}
+.year-heading p{
+  max-width: 416px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.63;
+  padding-bottom: 16px;
+}
+
+.year-point ol li{
+  list-style: none;
+  line-height: 1.63;
+}
+.year-point ol li i{
+  color: #16d887;
+}
